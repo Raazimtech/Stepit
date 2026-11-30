@@ -19,8 +19,8 @@ button{font:inherit}
 .skip:focus{transform:translateY(0)}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(243,241,232,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
 .header-inner{width:min(calc(100% - 2*var(--gutter)),var(--max));min-height:78px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:22px;font-weight:900;letter-spacing:-1.2px;white-space:nowrap}
-.brand img{width:42px;height:42px;object-fit:contain;mix-blend-mode:multiply}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:28px;font-weight:900;letter-spacing:-1.2px;white-space:nowrap}
+.brand img{width:48px;height:48px;object-fit:contain;mix-blend-mode:multiply}
 .nav-area{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
 .primary-nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}
 .primary-nav a{position:relative;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:.035em;white-space:nowrap}
@@ -291,7 +291,7 @@ em{font-style:normal;color:var(--acid-dark)}
 }
 @media(max-width:620px){
   :root{--gutter:20px}
-  .brand{font-size:20px}.brand img{width:37px;height:37px}
+  .brand{font-size:24px}.brand img{width:42px;height:42px}
   .home-hero{padding-top:42px;gap:15px}
   .hero-copy .kicker{font-size:9px;margin-bottom:26px}
   .hero-title{font-size:clamp(76px,19vw,116px);margin-bottom:21px}
