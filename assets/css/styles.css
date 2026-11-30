@@ -498,3 +498,59 @@ em{font-style:normal;color:var(--acid-dark)}
     top: -18%;
   }
 }
+
+
+/* TYPE RHYTHM AND FAQ CONTRAST REFINEMENT */
+.display {
+  letter-spacing: -.025em;
+  line-height: .91;
+}
+.oversize-quote p {
+  letter-spacing: -.025em;
+  line-height: .95;
+}
+.walk-copy h3 {
+  letter-spacing: -.02em;
+  line-height: .95;
+}
+.motion-panel h3 {
+  letter-spacing: -.018em;
+  line-height: .94;
+}
+.simple-band h2 {
+  letter-spacing: -.02em;
+  line-height: .9;
+}
+.callout-line {
+  letter-spacing: -.02em;
+  line-height: .96;
+}
+.about-ribbon p {
+  letter-spacing: -.02em;
+  line-height: .92;
+}
+.concept-main p {
+  letter-spacing: -.01em;
+}
+.prose-main .lead {
+  letter-spacing: -.01em;
+}
+.story-step h3 {
+  letter-spacing: -.02em;
+}
+.faq-item summary {
+  letter-spacing: -.015em;
+}
+.marquee-track {
+  letter-spacing: -.01em;
+}
+
+/* The red FAQ masthead uses pure white for accessible headline contrast. */
+.page-hero.red .kicker,
+.page-hero.red h1,
+.page-hero.red h1 em {
+  color: #FFFFFF;
+}
+.page-hero.red .kicker::before {
+  background: #FFFFFF;
+}
