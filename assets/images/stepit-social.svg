@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Stepit — Keep moving. We’ll count.</title>
-  <desc id="desc">An upcoming offline-first step counter for everyday movement.</desc>
-  <rect width="1200" height="630" fill="#dce827"/>
-  <path d="M850 0h350v630H850z" fill="#20271c"/>
-  <path d="M80 125h44" stroke="#20271c" stroke-width="6"/>
-  <text x="80" y="105" fill="#20271c" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">AN EVERYDAY STEP COUNTER</text>
-  <text x="76" y="300" fill="#171a13" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="800" letter-spacing="-9">STEPIT</text>
-  <text x="82" y="395" fill="#171a13" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-2">Keep moving.</text>
-  <text x="82" y="457" fill="#667018" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-2">We’ll count.</text>
-  <text x="84" y="548" fill="#34392b" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="3">OFFLINE-FIRST · ON-DEVICE · IN DEVELOPMENT</text>
-  <circle cx="1020" cy="315" r="105" fill="#dce827"/>
-  <path d="M974 317l38 38 72-90" fill="none" stroke="#20271c" stroke-width="19" stroke-linecap="square" stroke-linejoin="miter"/>
-  <text x="1020" y="530" text-anchor="middle" fill="#f4f3e9" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="4">STEPIT</text>
+<title id="title">Stepit — Keep moving. We'll count.</title>
+<desc id="desc">An upcoming offline-first step counter for everyday movement.</desc>
+<rect width="1200" height="630" fill="#B7F500"/>
+<path d="M840 0H1200V630H840Z" fill="#171916"/>
+<path d="M0 518L1200 390" stroke="#171916" stroke-width="2" opacity=".18"/>
+<text x="82" y="104" fill="#171916" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="5">AN EVERYDAY STEP COUNTER</text>
+<text x="72" y="292" fill="#171916" font-family="Impact,Arial Narrow,sans-serif" font-size="150" letter-spacing="-5">STEPIT</text>
+<text x="84" y="390" fill="#171916" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="700">Keep moving.</text>
+<text x="84" y="457" fill="#526900" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="700">We'll count.</text>
+<text x="86" y="552" fill="#34392B" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">OFFLINE-FIRST · ON-DEVICE · IN DEVELOPMENT</text>
+<path d="M980 164L1082 164L1140 222L1140 442L1082 500L980 500L922 442L922 222Z" fill="#B7F500" stroke="#F3F1E8" stroke-width="2"/>
+<path d="M964 358L1010 404L1100 272" fill="none" stroke="#171916" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="1030" y="565" text-anchor="middle" fill="#B7F500" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4">STEPIT</text>
 </svg>
