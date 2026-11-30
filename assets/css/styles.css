@@ -581,7 +581,7 @@ em{font-style:normal;color:var(--acid-dark)}
 .page-hero-art-contact .runner-cutout-contact {
   position: absolute;
   z-index: 2;
-  top: -18%;
+  top: -30%;
   bottom: auto;
   left: 52%;
   width: min(100%, 440px);
@@ -603,7 +603,7 @@ em{font-style:normal;color:var(--acid-dark)}
     min-height: 440px;
   }
   .page-hero-art-contact .runner-cutout-contact {
-    top: -18%;
+    top: -30%;
     width: min(100%, 390px);
   }
 }
