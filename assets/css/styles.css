@@ -57,8 +57,8 @@ em{font-style:normal;color:var(--acid-dark)}
 .hero-art-cross{position:absolute;z-index:4;left:2%;top:13%;width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px}
 .hero-rule{position:absolute;z-index:4;left:5%;right:12%;top:19%;height:1px;background:rgba(23,25,22,.32)}
 /* editorial sections */
-.marquee{background:var(--ink);color:var(--acid);overflow:hidden;padding:18px 0 22px;white-space:nowrap;border-block:1px solid var(--ink)}
-.marquee-track{display:flex;width:max-content;font-family:var(--display);font-size:clamp(32px,5vw,66px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;word-spacing:.1em;animation:marquee-scroll 34s linear infinite;will-change:transform}.marquee-track span{display:block;flex:0 0 auto;white-space:nowrap;padding-right:.4em}@keyframes marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee{background:var(--ink);color:var(--acid);padding:18px var(--gutter) 22px;border-block:1px solid var(--ink)}
+.marquee-track{max-width:var(--max);margin-inline:auto;font-family:var(--display);font-size:clamp(18px,2.8vw,38px);line-height:1.2;letter-spacing:-.02em;text-align:center;text-transform:uppercase;word-spacing:.1em;white-space:normal;overflow-wrap:anywhere}
 .manifesto{background:var(--ink);color:var(--paper);padding:clamp(100px,13vw,190px) 0 clamp(110px,14vw,200px);position:relative;overflow:hidden}
 .manifesto::after{content:"S";position:absolute;right:-2vw;bottom:-.34em;font-family:var(--display);font-size:clamp(300px,50vw,760px);line-height:1;color:rgba(183,245,0,.055);pointer-events:none}
 .manifesto-grid{position:relative;z-index:1;display:grid;grid-template-columns:.45fr 1.55fr .55fr;gap:35px;align-items:start}
@@ -291,7 +291,7 @@ em{font-style:normal;color:var(--acid-dark)}
 }
 @media(max-width:620px){
   :root{--gutter:20px}
-  .brand{font-size:24px}.brand img{width:42px;height:42px}
+  .brand{font-size:28px}.brand img{width:48px;height:48px}
   .home-hero{padding-top:42px;gap:15px}
   .hero-copy .kicker{font-size:9px;margin-bottom:26px}
   .hero-title{font-size:clamp(76px,19vw,116px);margin-bottom:21px}
@@ -301,7 +301,7 @@ em{font-style:normal;color:var(--acid-dark)}
   .hero-runner{width:142%;right:-25%;bottom:3%}
   .hero-index{left:0;font-size:8px}.hero-art-note{font-size:8px;right:0}
   .hero-art-cross{width:33px;height:33px;left:3%;top:14%}
-  .marquee{padding:13px 0}.marquee-track{font-size:35px}
+  .marquee{padding:14px var(--gutter)}.marquee-track{font-size:clamp(18px,4.6vw,26px)}
   .manifesto-grid{grid-template-columns:1fr;gap:34px}
   .manifesto-title{font-size:clamp(61px,14vw,94px)}
   .manifesto-copy{margin:28px 0 0;font-size:14px}
@@ -356,7 +356,6 @@ em{font-style:normal;color:var(--acid-dark)}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .marquee-track{animation:none}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
