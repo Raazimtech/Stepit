@@ -337,3 +337,164 @@ em{font-style:normal;color:var(--acid-dark)}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* RUNNER COMPOSITION CORRECTIONS
+   Keep architectural frames behind independent transparent cutouts. */
+.home-hero {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+.hero-art {
+  isolation: isolate;
+  z-index: 1;
+}
+.hero-stage {
+  inset: 7% 2% 16% 4%;
+  z-index: 0;
+}
+.hero-runner {
+  width: 176%;
+  right: -47%;
+  top: -7%;
+  bottom: auto;
+  z-index: 2;
+}
+
+/* These two page heroes use a separate frame layer so the runner is never
+   clipped by the polygon that supplies the background shape. */
+.page-hero-about,
+.page-hero-offline {
+  overflow: visible;
+}
+.page-hero-about .page-hero-art,
+.page-hero-offline .page-hero-art {
+  overflow: visible;
+  clip-path: none;
+  background: transparent;
+  isolation: isolate;
+}
+.page-hero-art-about {
+  min-height: 480px;
+}
+.page-hero-art-offline {
+  min-height: 520px;
+}
+.page-hero-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--acid);
+  clip-path: polygon(9% 0, 100% 0, 100% 84%, 83% 100%, 0 92%, 0 13%);
+  pointer-events: none;
+}
+.page-hero-art-about .runner-cutout-about {
+  position: absolute;
+  z-index: 2;
+  top: -10%;
+  bottom: auto;
+  left: 50%;
+  width: 108%;
+  max-width: none;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 20px 8px rgba(23, 25, 22, .12));
+}
+.page-hero-art-offline .runner-cutout-offline {
+  position: absolute;
+  z-index: 2;
+  top: -20%;
+  bottom: auto;
+  left: 55%;
+  width: 92%;
+  max-width: none;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 20px 8px rgba(0, 0, 0, .2));
+}
+.page-hero-art-about .art-note,
+.page-hero-art-offline .art-note {
+  z-index: 3;
+}
+
+/* The red panel becomes a background shape; the runner remains a foreground
+   element and is free to rise above the panel's top edge. */
+.device-art {
+  overflow: visible;
+  clip-path: none;
+  background: transparent;
+  isolation: isolate;
+}
+.device-art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--red);
+  clip-path: polygon(0 0, 88% 0, 100% 15%, 100% 100%, 12% 100%, 0 85%);
+  pointer-events: none;
+}
+.device-art img {
+  position: absolute;
+  z-index: 2;
+  top: -18%;
+  bottom: auto;
+  left: 50%;
+  width: min(112%, 560px);
+  max-width: none;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 20px 8px rgba(0, 0, 0, .18));
+}
+
+@media (max-width: 860px) {
+  .hero-runner {
+    width: 176%;
+    right: -47%;
+    top: -8%;
+  }
+  .page-hero-art-about {
+    min-height: 520px;
+  }
+  .page-hero-art-offline {
+    min-height: 560px;
+  }
+  .device-art {
+    min-height: 580px;
+  }
+}
+
+@media (max-width: 620px) {
+  .hero-art {
+    min-height: clamp(430px, 110vw, 490px);
+  }
+  .hero-stage {
+    inset: 8% 0 38% 3%;
+  }
+  .hero-runner {
+    width: 176%;
+    right: -47%;
+    top: -8%;
+  }
+  .page-hero-art-about {
+    min-height: 360px;
+  }
+  .page-hero-art-about .runner-cutout-about {
+    width: 110%;
+    top: -10%;
+  }
+  .page-hero-art-offline {
+    min-height: 440px;
+  }
+  .page-hero-art-offline .runner-cutout-offline {
+    width: 92%;
+    top: -20%;
+  }
+  .page-hero-offline {
+    padding-bottom: 85px;
+  }
+  .device-art {
+    min-height: 440px;
+  }
+  .device-art img {
+    width: 108%;
+    top: -18%;
+  }
+}
