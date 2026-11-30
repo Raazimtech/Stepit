@@ -291,7 +291,7 @@ em{font-style:normal;color:var(--acid-dark)}
 }
 @media(max-width:620px){
   :root{--gutter:20px}
-  .brand{font-size:28px}.brand img{width:48px;height:48px}
+  .brand{font-size:24px}.brand img{width:42px;height:42px}
   .home-hero{padding-top:42px;gap:15px}
   .hero-copy .kicker{font-size:9px;margin-bottom:26px}
   .hero-title{font-size:clamp(76px,19vw,116px);margin-bottom:21px}
