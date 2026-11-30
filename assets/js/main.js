@@ -1,31 +1,29 @@
 (() => {
-  const menuButton = document.querySelector("[data-menu-toggle]");
-  const navigation = document.querySelector("#primary-navigation");
-
-  if (menuButton && navigation) {
-    const closeMenu = () => {
-      menuButton.setAttribute("aria-expanded", "false");
-      menuButton.setAttribute("aria-label", "Open navigation");
-      navigation.classList.remove("is-open");
+  const toggle = document.querySelector("[data-menu-toggle]");
+  const nav = document.querySelector("#primary-navigation");
+  if (toggle && nav) {
+    const close = () => {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
+      nav.classList.remove("is-open");
     };
-
-    menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
-      navigation.classList.toggle("is-open", !isOpen);
+    toggle.addEventListener("click", () => {
+      const open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+      nav.classList.toggle("is-open", !open);
     });
-
-    navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && navigation.classList.contains("is-open")) {
-        closeMenu();
-        menuButton.focus();
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", close));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        close();
+        toggle.focus();
       }
     });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 860) close();
+    });
   }
-
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
