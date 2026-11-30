@@ -554,3 +554,56 @@ em{font-style:normal;color:var(--acid-dark)}
 .page-hero.red .kicker::before {
   background: #FFFFFF;
 }
+
+
+/* CONTACT RUNNER OVERLAP AND KICKER CLEANUP */
+.kicker {
+  gap: 0;
+}
+.kicker::before {
+  display: none;
+}
+
+/* Independent lime frame and foreground runner for the Contact masthead. */
+.page-hero-contact {
+  overflow: visible;
+}
+.page-hero-art-contact {
+  min-height: 520px;
+  overflow: visible;
+  clip-path: none;
+  background: transparent;
+  isolation: isolate;
+}
+.page-hero-art-contact .page-hero-frame {
+  inset: 9% 0 4%;
+}
+.page-hero-art-contact .runner-cutout-contact {
+  position: absolute;
+  z-index: 2;
+  top: -18%;
+  bottom: auto;
+  left: 52%;
+  width: min(100%, 440px);
+  max-width: none;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 20px 8px rgba(0, 0, 0, .18));
+}
+.page-hero-art-contact .art-note {
+  z-index: 3;
+}
+
+@media (max-width: 860px) {
+  .page-hero-art-contact {
+    min-height: 500px;
+  }
+}
+@media (max-width: 620px) {
+  .page-hero-art-contact {
+    min-height: 440px;
+  }
+  .page-hero-art-contact .runner-cutout-contact {
+    top: -18%;
+    width: min(100%, 390px);
+  }
+}
